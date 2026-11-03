@@ -1,0 +1,41 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.ipynb_checkpoints/
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Temporary files and logs
+.coverage
+.coverage.*
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Generated experiment output
+/Output/experiment_trends.png
+
+# Local project notes
+/Plan/
+/Journal/
+
+# Operating system files
+.DS_Store
+Thumbs.db
